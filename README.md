@@ -1,16 +1,24 @@
-# Richard Huang
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RichardHuang24/RichardHuang24/main/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RichardHuang24/RichardHuang24/main/hero-light.svg">
+  <img alt="Curiosity, made useful. Connected agents, layered video frames, and a wireframe world." src="https://raw.githubusercontent.com/RichardHuang24/RichardHuang24/main/hero-dark.svg" width="100%">
+</picture>
+
+## Richard Huang
 
 **Independent AI builder · Founder in the making**
 
-I build useful AI tools and explore what one person can create with AI. My interests span **AI agents**, **generative video**, **world models**, and whatever sparks the next experiment.
+I build useful AI tools and explore what one person can create with AI. My aim: turn curious experiments into independent products.
 
-My aim: turn curious experiments into independent products.
+**Exploring** &nbsp; AI agents · Generative video · World models
 
 ### AI Engineering
 Personal projects, prototypes, and learning by building.
 
-- **[Job Hunter](https://github.com/RichardHuang24/job-hunter)** — A self-hosted app for AI-assisted job matching, application tracking, and CV building.
-- **[Growth Stock Intelligence](https://github.com/RichardHuang24/stock-analysis-multi-agent-system)** — A multi-agent stock research experiment with LangGraph, retrieval-augmented chat, and an interactive dashboard.
+| [Job Hunter](https://github.com/RichardHuang24/job-hunter) | [Growth Stock Intelligence](https://github.com/RichardHuang24/stock-analysis-multi-agent-system) |
+| :--- | :--- |
+| A self-hosted app for AI-assisted job matching, application tracking, and CV building. | A multi-agent stock research experiment with retrieval-augmented chat and an interactive dashboard. |
+| <sub>Next.js · FastAPI · PostgreSQL</sub> | <sub>LangGraph · RAG · FastAPI</sub> |
 
 <details>
 <summary>Learning notes</summary>
@@ -20,9 +28,7 @@ Personal projects, prototypes, and learning by building.
 </details>
 
 ### AI Products
-A space for the independent products I build next.
-
-*Future launches will live here.*
+*A space for the independent products I build next. Future launches will live here.*
 
 ### Academic
 Research and coursework in machine learning, from theory to implementation.
